@@ -1,0 +1,18 @@
+{
+  "name": "job-queue-system",
+  "version": "1.0.0",
+  "description": "Robust and scalable Job Queue system",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "node dist/tests/index.js",
+    "dev": "tsc && node dist/tests/index.js"
+  },
+  "keywords": ["queue", "job", "async", "worker"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
